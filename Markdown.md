@@ -3,4 +3,4 @@ Markdown - язык разметки, стандартный для Github. Мо
 #  Заголовок первого уровня #
 2. Ссылки
 
-[пример](http://example.com/ "Primer2")
+[test](http://dotabuff.com/ "Ne najimai")
